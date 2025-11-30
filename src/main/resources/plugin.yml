@@ -1,0 +1,18 @@
+name: ChestPreview
+version: 1.0.0
+main: de.chestpreview.ChestPreviewPlugin
+api-version: '1.21'
+description: Automatically displays the top 3 items from a chest in an adjacent shelf
+author: Claude
+commands:
+  chestpreview:
+    description: Manage chest preview shelves
+    usage: /chestpreview [reload|info]
+    permission: chestpreview.admin
+permissions:
+  chestpreview.admin:
+    description: Allows managing the chest preview plugin
+    default: op
+  chestpreview.use:
+    description: Allows creating preview shelves
+    default: true
